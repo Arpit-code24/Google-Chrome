@@ -1,1 +1,1 @@
-Responsive Google Chrome page using html and css
+Responsive Google Chrome page using bootstrap
